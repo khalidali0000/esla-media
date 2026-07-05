@@ -1,0 +1,86 @@
+import React, { FC } from 'react'
+import Box from '@mui/material/Box'
+import Container from '@mui/material/Container'
+import Typography from '@mui/material/Typography'
+import PhoneIcon from '@mui/icons-material/Phone'
+import WhatsAppIcon from '@mui/icons-material/WhatsApp'
+import FacebookIcon from '@mui/icons-material/Facebook'
+import EmailIcon from '@mui/icons-material/Email'
+import LocationOnIcon from '@mui/icons-material/LocationOn'
+import { StyledButton } from '../styled-button'
+
+const HomeNewsLetter: FC = () => {
+  return (
+    <Box sx={{ backgroundColor: 'background.paper', py: { xs: 8, md: 10 } }}>
+      <Container>
+        <Box
+          sx={{
+            backgroundColor: 'secondary.main',
+            borderRadius: 10,
+            py: { xs: 4, md: 10 },
+            px: { xs: 4, md: 8 },
+            textAlign: 'center',
+          }}
+        >
+          <Typography variant="h1" component="h2" sx={{ mb: 1, fontSize: { xs: 32, md: 42 } }}>
+            Let&apos;s Build Your Next Digital Project
+          </Typography>
+          <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+            <Box sx={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 2, mb: 6 }}>
+              <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, p: 2, minWidth: 220, bgcolor: 'background.paper', borderRadius: 3, textAlign: 'left' }}>
+                <PhoneIcon sx={{ color: 'primary.main', fontSize: 28 }} />
+                <Box>
+                  <Typography sx={{ fontWeight: 700 }}>Call Us</Typography>
+                  <Typography>010 3494 1364</Typography>
+                </Box>
+              </Box>
+
+              <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, p: 2, minWidth: 220, bgcolor: 'background.paper', borderRadius: 3, textAlign: 'left' }}>
+                <WhatsAppIcon sx={{ color: 'primary.main', fontSize: 28 }} />
+                <Box>
+                  <Typography sx={{ fontWeight: 700 }}>WhatsApp</Typography>
+                  <Typography>+20 11 1616 3969</Typography>
+                </Box>
+              </Box>
+
+              <Box component="a" href="https://www.facebook.com/profile.php?id=100067701164530" target="_blank" rel="noopener noreferrer" sx={{ display: 'flex', alignItems: 'center', gap: 2, p: 2, minWidth: 220, bgcolor: 'background.paper', borderRadius: 3, textAlign: 'left', textDecoration: 'none', color: 'text.primary' }}>
+                <FacebookIcon sx={{ color: 'primary.main', fontSize: 28 }} />
+                <Box>
+                  <Typography sx={{ fontWeight: 700 }}>Facebook</Typography>
+                  <Typography>Connect with us</Typography>
+                </Box>
+              </Box>
+
+              <Box component="a" href="mailto:EslaMedia10@gmail.com" sx={{ display: 'flex', alignItems: 'center', gap: 2, p: 2, minWidth: 220, bgcolor: 'background.paper', borderRadius: 3, textAlign: 'left', textDecoration: 'none', color: 'text.primary' }}>
+                <EmailIcon sx={{ color: 'primary.main', fontSize: 28 }} />
+                <Box>
+                  <Typography sx={{ fontWeight: 700 }}>Email</Typography>
+                  <Typography>EslaMedia10@gmail.com</Typography>
+                </Box>
+              </Box>
+
+              <Box component="a" href="https://maps.app.goo.gl/7WA9Ud8NfXGBgqH6A?g_st=ac" target="_blank" rel="noopener noreferrer" sx={{ display: 'flex', alignItems: 'center', gap: 2, p: 2, minWidth: 220, bgcolor: 'background.paper', borderRadius: 3, textAlign: 'left', textDecoration: 'none', color: 'text.primary' }}>
+                <LocationOnIcon sx={{ color: 'primary.main', fontSize: 28 }} />
+                <Box>
+                  <Typography sx={{ fontWeight: 700 }}>Location</Typography>
+                  <Typography>mohandiseen - Giza - Egypt</Typography>
+                </Box>
+              </Box>
+            </Box>
+          </Box>
+
+          <StyledButton
+            size="large"
+            color="primary"
+            variant="contained"
+            onClick={() => window.open('https://wa.me/201116163969', '_blank', 'noopener')}
+          >
+            Contact Us →
+          </StyledButton>
+        </Box>
+      </Container>
+    </Box>
+  )
+}
+
+export default HomeNewsLetter
